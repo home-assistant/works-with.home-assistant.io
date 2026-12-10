@@ -135,6 +135,11 @@
             "name": "Aeotec",
             "logo": "aeotec.png",
             "link": "https://www.home-assistant.io/integrations/aeotec/"
+        },
+        {
+            "name": "WAGO",
+            "logo": "wago.png",
+            "link": "https://www.wago.com/"
         }
     ]
 }

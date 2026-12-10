@@ -1,0 +1,142 @@
+{
+  "companyName": "WAGO",
+  "brand": "wago",
+  "devices": [
+    {
+      "deviceName": "Home Relay; 2DI/2DO; 6 A; Wi-Fi",
+      "fullName": "WAGO Home Relay; 2DI/2DO; 6 A; Wi-Fi",
+      "modelNumber": "2757-1109",
+      "protocol": [
+        "Matter over WiFi"
+      ],
+      "websiteLink": "https://www.wago.com/de/home-automation/home-relay/p/2757-1109",
+      "deviceType": "Switch",
+      "secondaryDeviceType": [],
+      "relatedProducts": "",
+      "region": [
+        "Europe"
+      ],
+      "functionalityRemark": ""
+    },
+    {
+      "deviceName": "Home Relay; 1DI/1DO; 16 A; Wi-Fi",
+      "fullName": "WAGO Home Relay; 1DI/1DO; 16 A; Wi-Fi",
+      "modelNumber": "2757-1101",
+      "protocol": [
+        "Matter over WiFi"
+      ],
+      "websiteLink": "https://www.wago.com/de/home-automation/home-relay/p/2757-1101",
+      "deviceType": "Switch",
+      "secondaryDeviceType": [],
+      "relatedProducts": "",
+      "region": [
+        "Europe"
+      ],
+      "functionalityRemark": ""
+    },
+    {
+      "deviceName": "Home Blind Control; 2DI/2DO; 3 A; Wi-Fi",
+      "fullName": "WAGO Home Blind Control; 2DI/2DO; 3 A; Wi-Fi",
+      "modelNumber": "2757-1105",
+      "protocol": [
+        "Matter over WiFi"
+      ],
+      "websiteLink": "https://www.wago.com/de/home-automation/home-blind-control/p/2757-1105",
+      "deviceType": "Cover",
+      "secondaryDeviceType": [
+        "Shutter"
+      ],
+      "relatedProducts": "",
+      "region": [
+        "Europe"
+      ],
+      "functionalityRemark": ""
+    },
+    {
+      "deviceName": "Home Relay; 2DI/2DO; 6 A; Thread",
+      "fullName": "WAGO Home Relay; 2DI/2DO; 6 A; Thread",
+      "modelNumber": "2757-1110",
+      "protocol": [
+        "Matter over Thread"
+      ],
+      "websiteLink": "https://www.wago.com/de/home-automation/home-relay/p/2757-1110",
+      "deviceType": "Switch",
+      "secondaryDeviceType": [],
+      "relatedProducts": "",
+      "region": [
+        "Europe"
+      ],
+      "functionalityRemark": ""
+    },
+    {
+      "deviceName": "Home Relay; 1DI/1DO; 16 A; Thread",
+      "fullName": "WAGO Home Relay; 1DI/1DO; 16 A; Thread",
+      "modelNumber": "2757-1102",
+      "protocol": [
+        "Matter over Thread"
+      ],
+      "websiteLink": "https://www.wago.com/de/home-automation/home-relay/p/2757-1102",
+      "deviceType": "Switch",
+      "secondaryDeviceType": [],
+      "relatedProducts": "",
+      "region": [
+        "Europe"
+      ],
+      "functionalityRemark": ""
+    },
+    {
+      "deviceName": "Home Blind Control; 2DI/2DO; 3 A; Thread",
+      "fullName": "WAGO Home Blind Control; 2DI/2DO; 3 A; Thread",
+      "modelNumber": "2757-1106",
+      "protocol": [
+        "Matter over Thread"
+      ],
+      "websiteLink": "https://www.wago.com/de/home-automation/home-blind-control/p/2757-1106",
+      "deviceType": "Cover",
+      "secondaryDeviceType": [
+        "Shutter"
+      ],
+      "relatedProducts": "",
+      "region": [
+        "Europe"
+      ],
+      "functionalityRemark": ""
+    },
+    {
+      "deviceName": "Home Dimmer; 1DI/1AO; Wi-Fi",
+      "fullName": "WAGO Home Dimmer; 1DI/1AO; Wi-Fi",
+      "modelNumber": "2757-1107",
+      "protocol": [
+        "Matter over WiFi"
+      ],
+      "websiteLink": "https://www.wago.com/de/home-automation/home-dimmer/p/2757-1107",
+      "deviceType": "Switch",
+      "secondaryDeviceType": [
+        "Dimmer"
+      ],
+      "relatedProducts": "",
+      "region": [
+        "Europe"
+      ],
+      "functionalityRemark": ""
+    },
+    {
+      "deviceName": "Home Dimmer; 1DI/1AO; Thread",
+      "fullName": "WAGO Home Dimmer; 1DI/1AO; Thread",
+      "modelNumber": "2757-1108",
+      "protocol": [
+        "Matter over Thread"
+      ],
+      "websiteLink": "https://www.wago.com/de/home-automation/home-dimmer/p/2757-1108",
+      "deviceType": "Switch",
+      "secondaryDeviceType": [
+        "Dimmer"
+      ],
+      "relatedProducts": "",
+      "region": [
+        "Europe"
+      ],
+      "functionalityRemark": ""
+    }
+  ]
+}
