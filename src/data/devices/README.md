@@ -49,6 +49,7 @@ Each file should follow this structure:
   - **relatedProducts**: Required related products (e.g., hubs, bridges). Can be an object with `text` and `url` properties, or an empty string if not applicable
   - **region**: Array of geographic regions where the device is available (e.g., `["Worldwide"]`, `["USA", "Europe"]`, `["UK"]`)
   - **functionalityRemark**: Notes about protocol limitations or functionality constraints
+  - **hidden** (optional): Set to `true` to keep a device in the file but leave it out of the devices table and `devices.json`. Remove it (or set it to `false`) to show the device.
 
 ## Adding new devices
 

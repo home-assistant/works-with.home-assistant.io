@@ -106,6 +106,7 @@
       "deviceName": "Home Dimmer; 1DI/1AO; Wi-Fi",
       "fullName": "WAGO Home Dimmer; 1DI/1AO; Wi-Fi",
       "modelNumber": "2757-1107",
+      "hidden": true,
       "protocol": [
         "Matter over WiFi"
       ],
@@ -124,6 +125,7 @@
       "deviceName": "Home Dimmer; 1DI/1AO; Thread",
       "fullName": "WAGO Home Dimmer; 1DI/1AO; Thread",
       "modelNumber": "2757-1108",
+      "hidden": true,
       "protocol": [
         "Matter over Thread"
       ],
