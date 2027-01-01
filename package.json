@@ -16,6 +16,6 @@
 	},
 	"devDependencies": {
 		"astro": "7.5.4",
-		"sass": "1.109.0"
+		"sass": "2.3.0"
 	}
 }
